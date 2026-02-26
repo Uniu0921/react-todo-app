@@ -1,0 +1,134 @@
+/* ===== 画面中央 ===== */
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;   /* ← 真ん中 */
+  min-height: 100vh;
+}
+
+/* ===== アプリ本体 ===== */
+.app {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== タイトル ===== */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ===== 入力 ===== */
+input[type="text"],
+select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 8px 12px;
+  border: none;
+  background: #4fc3f7;   /* ✅ 水色 */
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+
+  margin-left: 10px;     /* 左スペース */
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #29b6f6;
+}
+
+/* ===== Todo ===== */
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 12px;
+  margin-bottom: 10px;
+
+  border-radius: 8px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+
+  transition: 0.2s;
+}
+
+.todo-item:hover {
+  transform: scale(1.01);
+}
+
+/* ===== 完了 ===== */
+.done span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* ===== 日付 ===== */
+.todo-item small {
+  color: #888;
+  font-size: 12px;
+}
+
+/* ===== 削除 ===== */
+.todo-item button {
+  margin-left: auto;
+  background: #ff5252;
+}
+
+.todo-item button:hover {
+  background: #e53935;
+}
+
+/* =========================
+   ⭐ 優先度 色分け
+========================= */
+
+/* 高 */
+.priority-high {
+  border-left: 6px solid #ff5252;
+  background: #fff5f5;
+}
+
+/* 中 */
+.priority-medium {
+  border-left: 6px solid #ffb300;
+  background: #fffaf0;
+}
+
+/* 低 */
+.priority-low {
+  border-left: 6px solid #42a5f5;
+  background: #f3f9ff;
+}
+
+.label {
+  margin-left: 10px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.filter-area {
+  margin-bottom: 20px;   /* ✅ 1行分スペース */
+}
+
+/* ===== 追加ボタンだけ ===== */
+.add-btn {
+  background: #0b13e8; /* 水色 */
+}
+
+.add-btn:hover {
+  background: #3399ff;
+}
