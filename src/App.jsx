@@ -86,9 +86,12 @@ function SortableItem({
       {todo.date && <small> {todo.date}</small>}
       <small>優先度：{todo.priority}</small>
 
-      <button onClick={() => deleteTodo(todo.id)}>
-        ❌
-      </button>
+     <button
+  onClick={() => deleteTodo(todo.id)}
+  className="delete-btn"
+>
+  ❌
+</button>
     </div>
   );
 }
