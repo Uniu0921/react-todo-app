@@ -83,22 +83,19 @@ button:hover {
 }
 
 /* ===== 削除 ===== */
-.todo-item button {
+.todo-item .delete-btn {
   margin-left: auto;
   background: #ff5252;
-}
-
-.todo-item button:hover {
-  background: #e53935;
-}
-
-.delete-btn {
   color: white;
-  background: transparent;
   border: none;
   cursor: pointer;
   font-size: 18px;
 }
+
+.todo-item .delete-btn:hover {
+  background: #e53935;
+}
+
 
 /* =========================
    ⭐ 優先度 色分け
