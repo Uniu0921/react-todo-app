@@ -90,7 +90,7 @@ function SortableItem({
   onClick={() => deleteTodo(todo.id)}
   className="delete-btn"
 >
-  ❌
+  ×
 </button>
     </div>
   );
